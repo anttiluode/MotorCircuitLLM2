@@ -1,5 +1,7 @@
 # Motor Circuit LLM 2 · Does the compass turn?
 
+[Closed-loop follow-up](RING.md) · Qwen stopped correctly on 64/64 text-heading trials while turning only left. The report separates heading readout, action choice and shortest paths.
+
 Qwen3-1.7B can represent an explicitly named heading in an ordered plane. The same plane often tracks the **starting heading** when asked to turn. A simple change to the assistant prefix shifts the answer far more than reflecting the compass axis.
 
 [Download the interactive viewer](https://raw.githubusercontent.com/anttiluode/MotorCircuitLLM2/main/index.html) and open it locally. Use Save As if your browser shows source. **Read the replies** displays the unedited and patched continuations for each object. All data are embedded. [Results table](verified/summary.txt) · [Raw replies](verified/side_generated.json) · [Edited replies](verified/follow.json) · [Earlier experiment](https://github.com/anttiluode/QwenMotorCircuit)

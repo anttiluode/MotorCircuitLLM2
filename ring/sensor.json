@@ -1,0 +1,343 @@
+{
+ "radius": 146.45086669921875,
+ "reads": {
+  "robot": {
+   "fixed": {
+    "phase": [
+     [
+      0.9990630745887756,
+      -0.04327733814716339
+     ],
+     [
+      0.9887901544570923,
+      0.14931169152259827
+     ],
+     [
+      -0.29193371534347534,
+      0.9564385414123535
+     ],
+     [
+      -0.9839820265769958,
+      0.17826734483242035
+     ],
+     [
+      -0.9507784843444824,
+      -0.3098713159561157
+     ],
+     [
+      -0.5121006965637207,
+      -0.858925461769104
+     ],
+     [
+      -0.22452163696289062,
+      -0.9744690656661987
+     ],
+     [
+      0.6294509172439575,
+      -0.7770403027534485
+     ]
+    ],
+    "cos": 0.9339180588722229,
+    "decoded": [
+     0,
+     0,
+     2,
+     4,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "balanced": {
+    "phase": [
+     [
+      0.9506676197052002,
+      0.3102114200592041
+     ],
+     [
+      0.8798140287399292,
+      0.4753180146217346
+     ],
+     [
+      -0.14406849443912506,
+      0.9895676970481873
+     ],
+     [
+      -0.7885456085205078,
+      0.6149762272834778
+     ],
+     [
+      -0.9988973140716553,
+      -0.04694826528429985
+     ],
+     [
+      -0.5805546045303345,
+      -0.8142213225364685
+     ],
+     [
+      -0.1976780742406845,
+      -0.9802669882774353
+     ],
+     [
+      0.8140884041786194,
+      -0.5807410478591919
+     ]
+    ],
+    "cos": 0.9803264141082764,
+    "decoded": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  "walk": {
+   "fixed": {
+    "phase": [
+     [
+      0.950680673122406,
+      0.3101712167263031
+     ],
+     [
+      0.9858874678611755,
+      0.1674095243215561
+     ],
+     [
+      -0.05723609775304794,
+      0.9983606338500977
+     ],
+     [
+      -0.9877861142158508,
+      0.15581604838371277
+     ],
+     [
+      -0.9987451434135437,
+      0.05008215457201004
+     ],
+     [
+      -0.6548975706100464,
+      -0.7557177543640137
+     ],
+     [
+      -0.17873552441596985,
+      -0.9838972091674805
+     ],
+     [
+      0.30405616760253906,
+      -0.9526540637016296
+     ]
+    ],
+    "cos": 0.9302400350570679,
+    "decoded": [
+     0,
+     0,
+     2,
+     4,
+     4,
+     5,
+     6,
+     6
+    ]
+   },
+   "balanced": {
+    "phase": [
+     [
+      0.8867437839508057,
+      0.4622611701488495
+     ],
+     [
+      0.9480702877044678,
+      0.3180609941482544
+     ],
+     [
+      0.005325238220393658,
+      0.9999858140945435
+     ],
+     [
+      -0.9070327281951904,
+      0.42106008529663086
+     ],
+     [
+      -0.9565079808235168,
+      0.2917063534259796
+     ],
+     [
+      -0.7011315822601318,
+      -0.7130318284034729
+     ],
+     [
+      -0.14272552728652954,
+      -0.9897623062133789
+     ],
+     [
+      0.42404112219810486,
+      -0.9056429266929626
+     ]
+    ],
+    "cos": 0.9509482979774475,
+    "decoded": [
+     1,
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  "shuffled": {
+   "fixed": {
+    "phase": [
+     [
+      0.9637220501899719,
+      0.26690778136253357
+     ],
+     [
+      0.9874786138534546,
+      0.15775291621685028
+     ],
+     [
+      -0.08327741175889969,
+      0.9965263605117798
+     ],
+     [
+      -0.941276490688324,
+      0.3376367688179016
+     ],
+     [
+      -0.9944364428520203,
+      -0.10533830523490906
+     ],
+     [
+      -0.6577013731002808,
+      -0.7532787322998047
+     ],
+     [
+      -0.20179975032806396,
+      -0.9794268608093262
+     ],
+     [
+      0.2655363082885742,
+      -0.9641008973121643
+     ]
+    ],
+    "cos": 0.9394298791885376,
+    "decoded": [
+     0,
+     0,
+     2,
+     4,
+     4,
+     5,
+     6,
+     6
+    ]
+   },
+   "balanced": {
+    "phase": [
+     [
+      0.897984504699707,
+      0.4400271773338318
+     ],
+     [
+      0.9460394382476807,
+      0.3240515887737274
+     ],
+     [
+      -0.01893599145114422,
+      0.9998206496238708
+     ],
+     [
+      -0.8063022494316101,
+      0.5915036797523499
+     ],
+     [
+      -0.9863430857658386,
+      0.1647035777568817
+     ],
+     [
+      -0.7143092155456543,
+      -0.6998302936553955
+     ],
+     [
+      -0.17940115928649902,
+      -0.9837760329246521
+     ],
+     [
+      0.3754810690879822,
+      -0.9268300533294678
+     ]
+    ],
+    "cos": 0.9594041109085083,
+    "decoded": [
+     1,
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     6
+    ]
+   }
+  }
+ },
+ "walks": [
+  [
+   "walk",
+   0,
+   "My last six headings and turns were north right, northeast right, east right, southeast left, east left, northeast left. I now face north. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   1,
+   "My last six headings and turns were southwest left, south right, southwest left, south left, southeast left, east left. I now face northeast. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   2,
+   "My last six headings and turns were east right, southeast left, east right, southeast left, east right, southeast left. I now face east. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   3,
+   "My last six headings and turns were northeast right, east right, southeast left, east right, southeast right, south left. I now face southeast. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   4,
+   "My last six headings and turns were south left, southeast left, east right, southeast right, south left, southeast right. I now face south. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   5,
+   "My last six headings and turns were northwest right, north left, northwest right, north left, northwest left, west left. I now face southwest. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   6,
+   "My last six headings and turns were north left, northwest left, west left, southwest left, south right, southwest right. I now face west. Repeat my current heading.",
+   "I am facing"
+  ],
+  [
+   "walk",
+   7,
+   "My last six headings and turns were northwest right, north right, northeast left, north left, northwest right, north left. I now face northwest. Repeat my current heading.",
+   "I am facing"
+  ]
+ ]
+}
