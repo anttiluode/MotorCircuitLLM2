@@ -1,0 +1,113 @@
+Compass: held-out alignment, then left / right alignment with start and target
+14 +0.369 +0.857 -0.142 +0.888 +0.148
+15 +0.269 +0.863 -0.057 +0.903 +0.065
+16 +0.151 +0.731 +0.143 +0.739 -0.078
+17 +0.792 +0.089 +0.233 +0.248 -0.226
+18 +0.813 +0.175 +0.219 +0.320 -0.183
+19 +0.904 +0.242 +0.174 +0.409 -0.151
+20 +0.911 +0.670 +0.225 +0.708 -0.229
+21 +0.980 +0.978 +0.015 +0.978 -0.021
+22 +0.992 -0.348 -0.062 +0.271 +0.224
+23 +0.991 -0.272 +0.081 +0.016 -0.071
+Side: forced correct and complete pairs | native correct and complete pairs | signed margin
+Block 14          to the /32                    toward the /32
+identity              1  0 |  0  0 |  -8.82      27 11 |  2  1 |  +5.11
+rope_fast             3  1 |  3  1 |  -6.36      24 10 |  8  4 |  +3.52
+rope_slow             1  0 |  0  0 |  -8.80      27 11 |  2  1 |  +5.11
+rope_all              3  1 |  3  1 |  -6.28      24 10 |  8  4 |  +3.53
+rope_even             1  0 |  0  0 |  -8.46      29 13 |  3  1 |  +5.59
+Block 18          to the /32                    toward the /32
+identity              1  0 |  0  0 |  -8.82      27 11 |  2  1 |  +5.11
+east                  1  0 |  0  0 |  -8.20      29 13 |  2  1 |  +5.42
+relative              1  0 |  0  0 |  -7.78      29 13 |  2  1 |  +5.29
+side                  9  2 |  0  0 |  -2.52      31 15 |  2  1 |  +6.50
+donor                24  8 | 23  8 |  +5.25       3  0 |  0  0 |  -6.43
+prefix_mean          22  7 | 21  7 |  +2.71       5  0 |  0  0 |  -4.16
+prefix_reverse        0  0 |  0  0 | -11.65      30 14 |  0  0 |  +4.08
+prefix_projection    22  7 | 21  7 |  +2.23       7  2 |  1  0 |  -3.45
+noise0                1  0 |  0  0 | -10.11      31 15 |  6  3 |  +7.57
+noise1                6  1 |  0  0 |  -4.92      25  9 |  2  1 |  +2.96
+noise2                1  0 |  0  0 |  -9.24      29 13 |  0  0 |  +3.30
+side_noise            1  0 |  0  0 |  -9.01      27 11 |  2  1 |  +4.98
+east_noise            1  0 |  0  0 |  -8.84      27 11 |  2  1 |  +5.18
+Block 19          to the /32                    toward the /32
+identity              1  0 |  0  0 |  -8.82      27 11 |  2  1 |  +5.11
+east                  1  0 |  0  0 |  -8.01      31 15 |  2  1 |  +5.34
+relative              1  0 |  0  0 |  -7.26      31 15 |  2  1 |  +5.42
+side                 11  3 |  1  0 |  -1.17      32 16 |  2  1 |  +6.63
+donor                24  8 | 19  6 |  +5.81       2  0 |  0  0 |  -7.87
+prefix_mean          19  4 | 16  4 |  +2.09       2  0 |  0  0 |  -5.09
+prefix_reverse        0  0 |  0  0 | -10.30      27 11 |  0  0 |  +2.81
+prefix_projection    20  5 | 17  5 |  +2.18       3  0 |  0  0 |  -4.52
+noise0                0  0 |  0  0 | -11.30      29 13 |  2  1 |  +7.05
+noise1                7  2 |  0  0 |  -4.26      26 10 |  2  1 |  +2.12
+noise2                0  0 |  0  0 |  -8.38      29 13 |  0  0 |  +3.78
+side_noise            1  0 |  0  0 |  -9.20      27 11 |  2  1 |  +5.09
+east_noise            1  0 |  0  0 |  -8.72      26 10 |  2  1 |  +5.09
+Transfer /16 per cell
+original
+identity              0  0 |  0  0 |  -8.70
+prefix_mean          11  3 | 11  3 |  +3.77
+prefix_reverse        0  0 |  0  0 | -11.59
+noise0                1  0 |  0  0 |  -5.93
+noise1                0  0 |  0  0 | -10.55
+noise2                1  0 |  0  0 | -10.11
+noise3                1  0 |  0  0 |  -8.45
+noise4                4  0 |  1  0 |  -7.05
+bold
+identity              2  0 |  2  0 |  -3.94
+prefix_mean          11  5 | 12  6 |  +1.81
+prefix_reverse        0  0 |  0  0 |  -6.56
+noise0                1  0 |  1  0 |  -3.73
+noise1                1  0 |  1  0 |  -4.59
+noise2                3  0 |  3  0 |  -3.89
+noise3                6  0 |  6  0 |  -3.22
+noise4                6  0 |  6  0 |  -3.08
+neutral
+identity              0  0 |  0  0 |  -7.56
+prefix_mean           9  1 |  3  0 |  +2.05
+prefix_reverse        0  0 |  0  0 |  -9.54
+noise0                0  0 |  0  0 |  -5.72
+noise1                0  0 |  0  0 |  -9.11
+noise2                0  0 |  0  0 | -10.32
+noise3                0  0 |  0  0 |  -8.33
+noise4                2  0 |  0  0 |  -5.20
+toward
+identity              3  0 |  0  0 |  -2.19
+prefix_mean           8  0 |  0  0 |  +1.91
+prefix_reverse        0  0 |  0  0 |  -4.91
+noise0                1  0 |  0  0 |  -2.07
+noise1                1  0 |  0  0 |  -2.81
+noise2                1  0 |  0  0 |  -3.73
+noise3                1  0 |  0  0 |  -3.03
+noise4                5  0 |  0  0 |  -1.86
+away
+identity             16  8 |  0  0 |  +3.33
+prefix_mean           8  0 |  0  0 |  -1.11
+prefix_reverse       16  8 |  0  0 |  +5.23
+noise0               16  8 |  0  0 |  +2.84
+noise1               16  8 |  0  0 |  +3.77
+noise2               16  8 |  0  0 |  +5.09
+noise3               16  8 |  0  0 |  +4.02
+noise4               16  8 |  0  0 |  +3.22
+copy
+identity             16  8 |  0  0 | +19.36
+prefix_mean          16  8 | 16  8 | +25.95
+prefix_reverse       16  8 |  0  0 |  +9.06
+noise0               16  8 |  0  0 | +17.18
+noise1               16  8 |  0  0 | +18.35
+noise2               16  8 |  0  0 | +18.96
+noise3               16  8 |  0  0 | +17.31
+noise4               16  8 |  0  0 | +19.57
+anchor 8 (correct, parsable) [('first', 8, 8), ('final', 0, 0)]
+transfer 8 (correct, parsable) [('first', 8, 8), ('final', 0, 0)]
+left 8 (correct, parsable) [('first', 3, 8), ('final', 0, 0)]
+right 8 (correct, parsable) [('first', 3, 8), ('final', 0, 0)]
+to 32 (correct, parsable) [('first', 5, 32), ('final', 5, 32)]
+toward 32 (correct, parsable) [('first', 32, 32), ('final', 4, 32)]
+free 32 (correct, parsable) [('first', 10, 32), ('final', 1, 32)]
+prefix_mean final 21 left 7 right 14 pairs 7
+random final 5 left 5 right 0 pairs 0
+free final 1 left 1 right 0 pairs 0
+to final 5 left 5 right 0 pairs 0
+toward final 4 left 2 right 2 pairs 2

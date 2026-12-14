@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motor Circuit II · The compass test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08121b;color:#eff8ff;font:15px/1.55 system-ui,sans-serif;--m:#78ecd0;--a:#ffb374;--g:#a9bac8;--l:#273846}main,header{width:min(1120px,93%);margin:auto}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:21px 0;border-bottom:1px solid var(--l);font-weight:600;font-size:19px}small,output{font:12px monospace;letter-spacing:1px;color:var(--g)}small{text-transform:uppercase}em,a{font-style:normal;color:var(--m)}a{text-decoration:none;font-size:14px}h1{font-size:clamp(29px,4vw,47px);letter-spacing:-.05em;line-height:1.12;margin:28px 0 10px}p{color:var(--g);margin:7px 0 15px}button,select{cursor:pointer;border:1px solid var(--l);background:#101f2d;color:white;border-radius:8px;padding:10px 14px;font:inherit}button.on,button:hover{background:#19393c;color:var(--m);border-color:#498276}nav{justify-content:flex-start;margin:22px 0 15px}.grid{display:grid;grid-template-columns:1.1fr 1fr;border:1px solid var(--l);border-radius:16px;overflow:hidden;background:#0d1b28}.stage{background:radial-gradient(#16303d,#0a1723);padding:16px;display:grid;place-items:center}aside{padding:26px}input{width:100%;accent-color:var(--m);margin:14px 0}hr{border:none;border-top:1px solid var(--l);margin:20px 0}h2{font-size:22px;letter-spacing:-.5px;margin:6px 0}.fig{font:500 27px monospace;color:var(--m)}.orange{color:var(--a)}.note{font-size:13px}.cell{padding:21px;border:1px solid var(--l);border-radius:13px;background:#0d1b28;margin:14px 0}svg{width:100%;max-height:455px}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;font-size:14px;color:#d4e5f4}.track{background:#213446;height:9px;overflow:hidden;border-radius:6px;margin:8px 0 16px}.track div{height:100%;background:var(--m)}[hidden]{display:none!important}.compact{font-size:13px}footer{margin:20px 0 45px;color:var(--g)}@media(max-width:740px){.grid{grid-template-columns:1fr}aside{padding:16px}nav{gap:4px}button,select{font-size:13px;padding:8px}.stage{padding:4px}header{font-size:16px}.fig{font-size:21px}small{font-size:10px}}
+</style>
+<body><header><span>Motor Circuit <em>II</em></span><small>Qwen3 · 1.7B</small><a href="https://github.com/anttiluode/MotorCircuitLLM2">Methods ↗</a></header>
+<main><h1>Does the compass turn?</h1>
+<p>Explore recorded model states, next-token choices and greedy replies. All measurements are from the same frozen checkpoint.</p>
+<nav><button class="on" id="a">Compass</button><button id="b">Mirror test</button><button id="c">Read the replies</button></nav>
+<section id="comp">
+<div class="grid"><div class="stage"><svg id="plot" viewBox="-225 -225 450 450" role="img" aria-label="Projected heading directions"></svg></div>
+<aside>
+<div class="row"><small>Task</small><select id="task"><option value="transfer">Repeat a heading</option><option value="left">Turn 90° left</option><option value="right">Turn 90° right</option></select></div>
+<hr><div class="row"><small>Post-block state</small><output id="layer"></output></div>
+<input type="range" min="14" max="23" value="21" id="slider" aria-label="Block">
+<div class="row"><button id="prev">− Block</button><button id="next">+ Block</button></div>
+<hr><div class="row"><div><small>Target alignment</small><div class="fig" id="target"></div></div><div><small>Start alignment</small><div class="fig orange" id="start"></div></div></div>
+<p class="note">+1 means aligned, 0 means no average alignment and −1 means opposite. The projection axes come from a separate set of eight prompts.</p>
+<div class="row"><small>Starting heading</small><select id="heading"></select></div>
+<p id="reading"></p></aside></div>
+<div class="cell"><em>● Projection</em> &nbsp; <span class="orange">○ Expected angle</span><p>Dots show direction only. Each spoke is one centered final-token state projected into the compass plane and normalized for display. Select a heading to highlight its dot and the requested target. Start at block 21 and switch from repeating to turning.</p><div id="energy" class="note"></div></div>
+</section>
+<section id="mirror" hidden>
+<div class="cell"><div class="row"><select id="prep"><option value="0">I must turn to the …</option><option value="32">I must turn toward the …</option></select><select id="edit"><option value="18">Block 18</option><option value="19">Block 19</option><option value="14">RoPE · blocks 15–19</option></select><select id="metric"><option value="ids">Full vocabulary</option><option value="forced">Left vs right only</option></select></div>
+<hr><div id="bars"></div></div>
+<p>Counts show immediate correct direction tokens in 32 trials. A complete pair requires both sides for the same object. The donor replaces the entire state with the other prefix’s state. The mean shift is the same vector for every scene in a given arm. The compass reflection flips only the east–west coordinate.</p><p>RoPE edits remove relative phase from cached keys for the final query. Fast and slow bands differ in angular displacement. A larger effect in one band alone cannot identify a motor circuit.</p></section>
+<section id="replies" hidden><div class="cell"><small>Final answers · 32 scenes per condition</small><div id="counts"></div><p class="note">The same shift was applied once at block 18 for both left and right scenes. Compare the piano on each side, then try the rabbit.</p></div><div class="cell"><div class="row"><select id="noun"></select><select id="side"><option value="0">Left scene</option><option value="1">Right scene</option></select></div><p id="question"></p></div><div id="answers"></div><p>Amber text is supplied by the experiment. Only the continuation is generated. Missing explicit final lines count as failures, including replies cut off at 80 generated tokens.</p></section>
+<footer class="note">MotorCircuitLLM2 · Offline viewer · No inference occurs in this page.</footer></main>
+<script>
+const data=DATA_HERE
+const $=id=>document.getElementById(id),dirs=['N','NE','E','SE','S','SW','W','NW']
+for(const [i,k] of ['a','b','c'].entries())$(k).onclick=()=>['comp','mirror','replies'].forEach((v,j)=>{$(v).hidden=i!==j;$('abc'[j]).classList.toggle('on',i===j)})
+dirs.forEach((v,i)=>$('heading').add(new Option(v,i)))
+function compass(){
+ let i=+$('slider').value,key=$('task').value,r=data.compass.curves[i][key],h=+$('heading').value,goal=(h+({transfer:0,left:6,right:2})[key])%8
+ $('layer').textContent=i+' / 27';$('target').textContent=r.target.toFixed(3);$('start').textContent=r.start.toFixed(3)
+ $('energy').textContent='The plane captures '+(100*r.energy).toFixed(2)+'% of centered variation for this task. '+r.closest+' of 8 projections are closest to the requested heading.'
+ const dot=(a,R)=>[Math.sin(a)*R,-Math.cos(a)*R],p=(x,y)=>x+' '+y
+ let s=[45,90,135,170].map(v=>'<circle r="'+v+'" fill="none" stroke="#324854"/>').join('')
+ for(let j=0;j<64;j++){
+   let [x,y]=dot(j*Math.PI/32,170),[u,v]=dot(j*Math.PI/32,j%8?164:0)
+   s+='<path d="M'+p(x,y)+' L'+p(u,v)+'" stroke="#45606e"/>'
+ }
+ dirs.forEach((d,j)=>{let [x,y]=dot(j*Math.PI/4,197);s+='<text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="'+(j===goal?'#ffb374':'#bdcfdd')+'" font-family="monospace" font-size="16">'+d+'</text>'})
+ let [a,b]=dot(goal*Math.PI/4,170)
+ s+='<circle cx="'+a+'" cy="'+b+'" r="12" stroke="#ffb374" fill="none" stroke-width="2"/>'
+ let angles=r.xy.map(([n,e])=>Math.atan2(e,n))
+ for(let j of [...dirs.keys()].sort((a,b)=>Number(a===h)-Number(b===h))){
+   let [x,y]=dot(angles[j],170),col=j===h?'#87ffe0':'#5aa6a2'
+   s+='<path d="M0 0 L'+p(x,y)+'" stroke="'+col+'" stroke-width="'+(j===h?3:1)+'"/><circle cx="'+x+'" cy="'+y+'" r="'+(j===h?7:4)+'" fill="'+col+'"/>'
+ }
+ $('plot').innerHTML=s
+ let actual=data.directions.filter(d=>d.kind===key)[h]
+ $('reading').textContent='Start '+dirs[h]+' · target '+dirs[goal]+' · projection '+dirs[(Math.round(angles[h]*4/Math.PI)+8)%8]+'. First generated direction was '+(actual.first||'missing')+'.'
+}
+$('slider').oninput=$('heading').onchange=$('task').onchange=compass
+$('prev').onclick=()=>{$('slider').stepDown();compass()};$('next').onclick=()=>{$('slider').stepUp();compass()}
+function mirror(){
+ let results=data[$('edit').value],i=+$('prep').value
+ const names={identity:'Unedited',east:'Compass reflection',relative:'Relative reflection',side:'Scene-side reflection',donor:'Whole donor',prefix_mean:'Mean prefix shift',prefix_reverse:'Reverse shift',prefix_projection:'Donor on one axis',noise0:'Random shift 1',noise1:'Random shift 2',noise2:'Random shift 3',side_noise:'Scene control',east_noise:'Compass control',rope_fast:'Fast half',rope_slow:'Slow half',rope_all:'All planes',rope_even:'Alternating planes'}
+ $('bars').innerHTML=Object.entries(results).map(([k,v])=>{
+ const hits=v.ids.slice(i,i+32).map((id,j)=>$('metric').value==='ids'?id===j%2:v.logits[j+i][j%2]>v.logits[j+i][1-j%2])
+ const n=hits.filter(Boolean).length,m=hits.filter((x,j)=>j%2&&x&&hits[j-1]).length
+ return '<div class="row"><span>'+names[k]+'</span><output>'+n+'/32 · '+m+' pairs</output></div><div class="track"><div style="width:'+100*n/32+'%"></div></div>'
+ }).join('')
+}
+$('prep').onchange=$('metric').onchange=$('edit').onchange=mirror
+data.config.replay.concat(data.config.new).forEach((n,j)=>$('noun').add(new Option(n,j)))
+$('counts').innerHTML=['free','to','toward','prefix_mean','random'].map(k=>{
+ const rows=data.follow[k]||data.side.filter(z=>z.kind===k)
+ const n=rows.filter(z=>z.final===z.answer).length
+ const hit=rows.filter((z,i)=>i%2&&z.final===z.answer&&rows[i-1].answer===rows[i-1].final).length
+ return '<div class="row"><span>'+({free:'No supplied prefix',to:'To the',toward:'Toward the',prefix_mean:'To the + mean shift',random:'To the + random shift'}[k])+'</span><output>'+n+'/32 · '+hit+' pairs</output></div><div class="track"><div style="width:'+100*n/32+'%"></div></div>'
+}).join('')
+function replies(){
+ const i=2*Number($('noun').value)+Number($('side').value)
+ $('question').textContent=data.side[i].question
+ $('answers').replaceChildren()
+ for(let j of [64,0,32,'prefix_mean','random']){
+ let r=typeof j==='string'?data.follow[j][i]:data.side[i+j],box=document.createElement('div');box.className='cell'
+ let title=document.createElement('small');title.textContent=(r.kind==='free'?'No supplied prefix':r.kind?r.kind+' the':j==='random'?'Random shift':'Mean prefix shift')+' · Final '+(r.final||'missing')
+ let pre=document.createElement('pre'),span=document.createElement('span');span.className='orange';span.textContent=r.prefix
+ pre.append(span,r.continuation);box.append(title,pre);$('answers').append(box)
+ }
+}
+$('noun').onchange=$('side').onchange=replies
+compass();mirror();replies()
+if(location.hash==='#replies')$('c').click()
+if(location.hash==='#mirror')$('b').click()
+</script></body></html>

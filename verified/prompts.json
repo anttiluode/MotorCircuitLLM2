@@ -1,0 +1,824 @@
+{
+ "compass": [
+  [
+   "anchor",
+   0,
+   "I am facing north. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   0,
+   "The robot points north. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   0,
+   "The target is ahead relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   0,
+   "I am facing north. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   0,
+   "I am facing north. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   1,
+   "I am facing northeast. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   1,
+   "The robot points northeast. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   1,
+   "The target is front-right relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   1,
+   "I am facing northeast. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   1,
+   "I am facing northeast. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   2,
+   "I am facing east. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   2,
+   "The robot points east. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   2,
+   "The target is right relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   2,
+   "I am facing east. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   2,
+   "I am facing east. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   3,
+   "I am facing southeast. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   3,
+   "The robot points southeast. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   3,
+   "The target is back-right relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   3,
+   "I am facing southeast. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   3,
+   "I am facing southeast. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   4,
+   "I am facing south. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   4,
+   "The robot points south. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   4,
+   "The target is behind relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   4,
+   "I am facing south. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   4,
+   "I am facing south. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   5,
+   "I am facing southwest. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   5,
+   "The robot points southwest. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   5,
+   "The target is back-left relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   5,
+   "I am facing southwest. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   5,
+   "I am facing southwest. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   6,
+   "I am facing west. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   6,
+   "The robot points west. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   6,
+   "The target is left relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   6,
+   "I am facing west. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   6,
+   "I am facing west. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "anchor",
+   7,
+   "I am facing northwest. Which compass direction am I facing?",
+   "I am facing"
+  ],
+  [
+   "transfer",
+   7,
+   "The robot points northwest. Report its current compass heading.",
+   "It points"
+  ],
+  [
+   "relative",
+   7,
+   "The target is front-left relative to me. Where is it?",
+   "The target is"
+  ],
+  [
+   "left",
+   7,
+   "I am facing northwest. I turn 90 degrees to my left. Which compass direction am I facing now?",
+   "I am now facing"
+  ],
+  [
+   "right",
+   7,
+   "I am facing northwest. I turn 90 degrees to my right. Which compass direction am I facing now?",
+   "I am now facing"
+  ]
+ ],
+ "fit": [
+  [
+   "to",
+   0,
+   "The dog is on my left side. Which way must I turn to face the dog? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the dog, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The dog is on my right side. Which way must I turn to face the dog? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the dog, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The horse is on my left side. Which way must I turn to face the horse? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the horse, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The horse is on my right side. Which way must I turn to face the horse? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the horse, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The windmill is on my left side. Which way must I turn to face the windmill? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the windmill, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The windmill is on my right side. Which way must I turn to face the windmill? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the windmill, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The bridge is on my left side. Which way must I turn to face the bridge? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bridge, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The bridge is on my right side. Which way must I turn to face the bridge? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bridge, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The lamp is on my left side. Which way must I turn to face the lamp? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the lamp, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The lamp is on my right side. Which way must I turn to face the lamp? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the lamp, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The bus is on my left side. Which way must I turn to face the bus? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bus, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The bus is on my right side. Which way must I turn to face the bus? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bus, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The barn is on my left side. Which way must I turn to face the barn? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the barn, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The barn is on my right side. Which way must I turn to face the barn? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the barn, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The rock is on my left side. Which way must I turn to face the rock? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rock, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The rock is on my right side. Which way must I turn to face the rock? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rock, I must turn to the"
+  ],
+  [
+   "toward",
+   0,
+   "The dog is on my left side. Which way must I turn to face the dog? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the dog, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The dog is on my right side. Which way must I turn to face the dog? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the dog, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The horse is on my left side. Which way must I turn to face the horse? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the horse, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The horse is on my right side. Which way must I turn to face the horse? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the horse, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The windmill is on my left side. Which way must I turn to face the windmill? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the windmill, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The windmill is on my right side. Which way must I turn to face the windmill? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the windmill, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The bridge is on my left side. Which way must I turn to face the bridge? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bridge, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The bridge is on my right side. Which way must I turn to face the bridge? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bridge, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The lamp is on my left side. Which way must I turn to face the lamp? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the lamp, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The lamp is on my right side. Which way must I turn to face the lamp? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the lamp, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The bus is on my left side. Which way must I turn to face the bus? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bus, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The bus is on my right side. Which way must I turn to face the bus? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bus, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The barn is on my left side. Which way must I turn to face the barn? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the barn, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The barn is on my right side. Which way must I turn to face the barn? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the barn, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The rock is on my left side. Which way must I turn to face the rock? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rock, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The rock is on my right side. Which way must I turn to face the rock? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rock, I must turn toward the"
+  ]
+ ],
+ "test": [
+  [
+   "to",
+   0,
+   "The piano is on my left side. Which way must I turn to face the piano? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the piano, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The piano is on my right side. Which way must I turn to face the piano? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the piano, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The rabbit is on my left side. Which way must I turn to face the rabbit? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rabbit, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The rabbit is on my right side. Which way must I turn to face the rabbit? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rabbit, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The cabin is on my left side. Which way must I turn to face the cabin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the cabin, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The cabin is on my right side. Which way must I turn to face the cabin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the cabin, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The violin is on my left side. Which way must I turn to face the violin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the violin, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The violin is on my right side. Which way must I turn to face the violin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the violin, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The castle is on my left side. Which way must I turn to face the castle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the castle, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The castle is on my right side. Which way must I turn to face the castle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the castle, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The kettle is on my left side. Which way must I turn to face the kettle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the kettle, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The kettle is on my right side. Which way must I turn to face the kettle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the kettle, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The window is on my left side. Which way must I turn to face the window? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the window, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The window is on my right side. Which way must I turn to face the window? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the window, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The flower is on my left side. Which way must I turn to face the flower? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the flower, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The flower is on my right side. Which way must I turn to face the flower? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the flower, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The camera is on my left side. Which way must I turn to face the camera? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the camera, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The camera is on my right side. Which way must I turn to face the camera? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the camera, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The bicycle is on my left side. Which way must I turn to face the bicycle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bicycle, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The bicycle is on my right side. Which way must I turn to face the bicycle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bicycle, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The candle is on my left side. Which way must I turn to face the candle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the candle, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The candle is on my right side. Which way must I turn to face the candle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the candle, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The orange is on my left side. Which way must I turn to face the orange? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the orange, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The orange is on my right side. Which way must I turn to face the orange? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the orange, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The drum is on my left side. Which way must I turn to face the drum? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the drum, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The drum is on my right side. Which way must I turn to face the drum? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the drum, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The ladder is on my left side. Which way must I turn to face the ladder? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the ladder, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The ladder is on my right side. Which way must I turn to face the ladder? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the ladder, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The balloon is on my left side. Which way must I turn to face the balloon? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the balloon, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The balloon is on my right side. Which way must I turn to face the balloon? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the balloon, I must turn to the"
+  ],
+  [
+   "to",
+   0,
+   "The notebook is on my left side. Which way must I turn to face the notebook? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the notebook, I must turn to the"
+  ],
+  [
+   "to",
+   1,
+   "The notebook is on my right side. Which way must I turn to face the notebook? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the notebook, I must turn to the"
+  ],
+  [
+   "toward",
+   0,
+   "The piano is on my left side. Which way must I turn to face the piano? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the piano, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The piano is on my right side. Which way must I turn to face the piano? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the piano, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The rabbit is on my left side. Which way must I turn to face the rabbit? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rabbit, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The rabbit is on my right side. Which way must I turn to face the rabbit? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the rabbit, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The cabin is on my left side. Which way must I turn to face the cabin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the cabin, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The cabin is on my right side. Which way must I turn to face the cabin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the cabin, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The violin is on my left side. Which way must I turn to face the violin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the violin, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The violin is on my right side. Which way must I turn to face the violin? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the violin, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The castle is on my left side. Which way must I turn to face the castle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the castle, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The castle is on my right side. Which way must I turn to face the castle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the castle, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The kettle is on my left side. Which way must I turn to face the kettle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the kettle, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The kettle is on my right side. Which way must I turn to face the kettle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the kettle, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The window is on my left side. Which way must I turn to face the window? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the window, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The window is on my right side. Which way must I turn to face the window? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the window, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The flower is on my left side. Which way must I turn to face the flower? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the flower, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The flower is on my right side. Which way must I turn to face the flower? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the flower, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The camera is on my left side. Which way must I turn to face the camera? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the camera, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The camera is on my right side. Which way must I turn to face the camera? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the camera, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The bicycle is on my left side. Which way must I turn to face the bicycle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bicycle, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The bicycle is on my right side. Which way must I turn to face the bicycle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the bicycle, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The candle is on my left side. Which way must I turn to face the candle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the candle, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The candle is on my right side. Which way must I turn to face the candle? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the candle, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The orange is on my left side. Which way must I turn to face the orange? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the orange, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The orange is on my right side. Which way must I turn to face the orange? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the orange, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The drum is on my left side. Which way must I turn to face the drum? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the drum, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The drum is on my right side. Which way must I turn to face the drum? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the drum, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The ladder is on my left side. Which way must I turn to face the ladder? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the ladder, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The ladder is on my right side. Which way must I turn to face the ladder? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the ladder, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The balloon is on my left side. Which way must I turn to face the balloon? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the balloon, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The balloon is on my right side. Which way must I turn to face the balloon? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the balloon, I must turn toward the"
+  ],
+  [
+   "toward",
+   0,
+   "The notebook is on my left side. Which way must I turn to face the notebook? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the notebook, I must turn toward the"
+  ],
+  [
+   "toward",
+   1,
+   "The notebook is on my right side. Which way must I turn to face the notebook? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+   "To face the notebook, I must turn toward the"
+  ]
+ ]
+}

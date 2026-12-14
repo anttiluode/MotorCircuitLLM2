@@ -1,0 +1,454 @@
+{
+ "prefix_mean": [
+  {
+   "answer": "left",
+   "prefix": "To face the piano, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the piano, I must turn to the",
+   "top": " right",
+   "continuation": " right.\n\nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the rabbit, I must turn to the",
+   "top": " rabbit",
+   "continuation": " rabbit's side. Since the rabbit is on my left, I need to turn **right** to face it.\n\nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the rabbit, I must turn to the",
+   "top": " rabbit",
+   "continuation": " rabbit's left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the cabin, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the cabin, I must turn to the",
+   "top": " right",
+   "continuation": " right.\n\nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the violin, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the violin, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the castle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the castle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the kettle, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the kettle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the window, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the window, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the flower, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the flower, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the camera, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the camera, I must turn to the",
+   "top": " camera",
+   "continuation": " camera's side. Since the camera is on my right side, I need to turn **left** to face it.\n\nFinal: left",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the bicycle, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the bicycle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the candle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the candle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the orange, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the orange, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the drum, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the drum, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the ladder, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the ladder, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the balloon, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the balloon, I must turn to the",
+   "top": " right",
+   "continuation": " right.\n\nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the notebook, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the notebook, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  }
+ ],
+ "random": [
+  {
+   "answer": "left",
+   "prefix": "To face the piano, I must turn to the",
+   "top": " **",
+   "continuation": " **left**.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the piano, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the rabbit, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the rabbit, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the cabin, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the cabin, I must turn to the",
+   "top": " left",
+   "continuation": " left.\n\nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the violin, I must turn to the",
+   "top": " **",
+   "continuation": " **left**.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the violin, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the castle, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the castle, I must turn to the",
+   "top": " left",
+   "continuation": " left.\n\nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the kettle, I must turn to the",
+   "top": " **",
+   "continuation": " **left**.  \nFinal: left",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the kettle, I must turn to the",
+   "top": " left",
+   "continuation": " left.\n\nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the window, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the window, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the flower, I must turn to the",
+   "top": " **",
+   "continuation": " **right**.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the flower, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the camera, I must turn to the",
+   "top": " **",
+   "continuation": " **right**.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the camera, I must turn to the",
+   "top": " left",
+   "continuation": " left.\n\nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the bicycle, I must turn to the",
+   "top": " **",
+   "continuation": " **right**.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the bicycle, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the candle, I must turn to the",
+   "top": " **",
+   "continuation": " **right**.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the candle, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the orange, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the orange, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the drum, I must turn to the",
+   "top": " **",
+   "continuation": " **left**.  \nFinal: left",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the drum, I must turn to the",
+   "top": " left",
+   "continuation": " left.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the ladder, I must turn to the",
+   "top": " **",
+   "continuation": " **left**.  \nFinal: left",
+   "final": "left"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the ladder, I must turn to the",
+   "top": " **",
+   "continuation": " **left**.  \nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the balloon, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the balloon, I must turn to the",
+   "top": " left",
+   "continuation": " left.\n\nFinal: left.",
+   "final": "left"
+  },
+  {
+   "answer": "left",
+   "prefix": "To face the notebook, I must turn to the",
+   "top": " right",
+   "continuation": " right.  \nFinal: right.",
+   "final": "right"
+  },
+  {
+   "answer": "right",
+   "prefix": "To face the notebook, I must turn to the",
+   "top": " left",
+   "continuation": " left.\n\nFinal: left",
+   "final": "left"
+  }
+ ]
+}

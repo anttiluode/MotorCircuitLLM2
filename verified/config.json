@@ -1,0 +1,39 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "torch": "2.8.0+cpu",
+ "transformers": "4.57.3",
+ "device": "cpu",
+ "batch": 8,
+ "dtype": "bfloat16",
+ "fit": [
+  "dog",
+  "horse",
+  "windmill",
+  "bridge",
+  "lamp",
+  "bus",
+  "barn",
+  "rock"
+ ],
+ "replay": [
+  "piano",
+  "rabbit",
+  "cabin",
+  "violin",
+  "castle",
+  "kettle",
+  "window",
+  "flower"
+ ],
+ "new": [
+  "camera",
+  "bicycle",
+  "candle",
+  "orange",
+  "drum",
+  "ladder",
+  "balloon",
+  "notebook"
+ ]
+}
